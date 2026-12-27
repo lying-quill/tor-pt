@@ -18,7 +18,7 @@
   {
     "name": "lyrebird",
     "src": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird.git",
-    "tag": "lyrebird-0.8.1",
+    "tag": "0.10.1",
     "build": {
       "script": [
         "make build"
