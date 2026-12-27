@@ -2,7 +2,7 @@
   {
     "name": "snowflake",
     "src": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake.git",
-    "tag": "v2.14.1",
+    "tag": "v2.15.5",
     "build": {
       "script": [
         "export CGO_ENABLED=0",
